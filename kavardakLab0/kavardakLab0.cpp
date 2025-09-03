@@ -9,6 +9,5 @@ int main()
     cin >> a;
 
     cout << "Your number is " << a;
-    return 1;
 
 }
